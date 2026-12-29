@@ -1,0 +1,9 @@
+{
+  "name": "aquasmart-crisis-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local demo dashboard for reporting and managing water crisis complaints.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
